@@ -1,0 +1,300 @@
+/* =========================
+   FOOTER
+========================= */
+
+
+.footer {
+
+    margin-top:100px;
+
+    padding:80px 8% 30px;
+
+
+    background:#ffffff;
+
+
+    border-top:
+
+    1px solid rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+.footer-container {
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    2fr 1fr 1fr 1fr;
+
+
+    gap:50px;
+
+
+}
+
+
+
+
+
+/* Brand */
+
+
+.footer-logo {
+
+
+    text-decoration:none;
+
+
+    color:#111;
+
+
+    font-size:2rem;
+
+
+    font-weight:800;
+
+
+    letter-spacing:5px;
+
+
+}
+
+
+
+.footer-brand p {
+
+
+    margin-top:20px;
+
+
+    max-width:350px;
+
+
+    color:#666;
+
+
+    line-height:1.7;
+
+
+}
+
+
+
+
+
+
+
+/* Columns */
+
+
+.footer-column {
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:15px;
+
+
+}
+
+
+
+.footer-column h3 {
+
+
+    color:#111;
+
+
+    margin-bottom:15px;
+
+
+    font-size:1.1rem;
+
+
+}
+
+
+
+.footer-column a,
+.footer-column p {
+
+
+    text-decoration:none;
+
+
+    color:#777;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.footer-column a:hover {
+
+
+    color:#c59b2d;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* Liquid Glass Bottom */
+
+
+.footer-bottom {
+
+
+    margin-top:70px;
+
+
+    padding:25px 35px;
+
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    align-items:center;
+
+
+
+    border-radius:30px;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(255,255,255,.8),
+
+        rgba(240,240,240,.6)
+
+    );
+
+
+
+    backdrop-filter:blur(25px);
+
+
+
+    border:
+
+    1px solid rgba(0,0,0,.08);
+
+
+
+    box-shadow:
+
+
+    0 20px 50px rgba(0,0,0,.08);
+
+
+}
+
+
+
+.footer-bottom p {
+
+
+    color:#777;
+
+
+    font-size:.9rem;
+
+
+}
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:900px){
+
+
+    .footer-container {
+
+
+        grid-template-columns:1fr 1fr;
+
+
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+    .footer {
+
+
+        padding:60px 30px 25px;
+
+
+    }
+
+
+
+    .footer-container {
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .footer-bottom {
+
+
+        flex-direction:column;
+
+
+        gap:15px;
+
+
+        text-align:center;
+
+
+    }
+
+
+}

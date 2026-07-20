@@ -1,0 +1,206 @@
+/* =========================
+   GLOBAL MOBILE OPTIMIZATION
+========================= */
+
+
+*,
+*::before,
+*::after {
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+
+html {
+
+    width:100%;
+
+    min-height:100%;
+
+    overflow-x:hidden;
+
+    scroll-behavior:smooth;
+
+    -webkit-text-size-adjust:100%;
+
+}
+
+
+
+body {
+
+    width:100%;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:#ffffff;
+
+    font-family:
+
+    "Inter",
+
+    "Poppins",
+
+    Arial,
+
+    sans-serif;
+
+
+    -webkit-font-smoothing:antialiased;
+
+    -moz-osx-font-smoothing:grayscale;
+
+}
+
+
+
+/* React root */
+
+#root {
+
+    width:100%;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+
+
+
+
+
+/* =========================
+   REMOVE SCROLLBAR
+========================= */
+
+
+/* Chrome, Safari, Edge */
+
+::-webkit-scrollbar {
+
+    display:none;
+
+}
+
+
+
+/* Firefox */
+
+html {
+
+    scrollbar-width:none;
+
+}
+
+
+
+/* Internet Explorer */
+
+body {
+
+    -ms-overflow-style:none;
+
+}
+
+
+
+
+
+
+
+/* =========================
+   IMAGE FIXES
+========================= */
+
+
+img {
+
+    max-width:100%;
+
+    height:auto;
+
+    display:block;
+
+}
+
+
+
+
+
+/* =========================
+   BUTTON FIXES MOBILE
+========================= */
+
+
+button {
+
+    font-family:inherit;
+
+    -webkit-tap-highlight-color:transparent;
+
+}
+
+
+
+
+
+/* =========================
+   MOBILE VIEWPORT FIX
+========================= */
+
+
+@media(max-width:768px){
+
+
+    html {
+
+        font-size:15px;
+
+    }
+
+
+
+    body {
+
+        overflow-x:hidden;
+
+    }
+
+
+
+    button {
+
+        touch-action:manipulation;
+
+    }
+
+
+}
+
+
+
+
+
+/* Small Android devices */
+
+@media(max-width:360px){
+
+
+    html {
+
+        font-size:14px;
+
+    }
+
+
+}
